@@ -5,7 +5,7 @@ General:
 
 Features:
 - [The "§" symbol](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the--symbol)
-- [The chat message maximum size](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the-chat-message_maximum-size)
+- [The chat message maximum size](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the-chat-message-maximum-size)
 - [The "commandBlockEnabled" gamerule](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the-commandblockenabled-gamerule)
 ***
 ## Installation
@@ -25,3 +25,23 @@ The maximum size of the messages that you can send in the chat has been increase
 ***
 ## The "commandBlockEnabled" gamerule
 This new gamerule allows you to enable or disable command blocks easily. It also disables the loop function. However, you can still use commands.
+***
+## /mmt blockdata
+Usage: `/mmt blockdata <x> <y> <z>`
+This opens you a GUI that allows you to edit the NBT of any block.
+***
+## /mmt entitydata
+Usage: `/mmt entitydata <selector>`
+This opens you a GUI that allows you to edit the NBT of any entity, except the player.
+***
+## /mmt search
+Usage: `/mmt search text|regex <text>`
+This will show you the command blocks matching with the text or regular expression.
+***
+## /mmt replace
+Usage: `/mmt search text|regex <text>`
+(You first need to use the /mmt search command)
+This will edit the command of the command blocks found with /mmt search, by replacing the matching text with the text.
+***
+## CTRL + F
+It allows you to open a GUI, that helps you to use the /mmt search and /mmt replace commands.
