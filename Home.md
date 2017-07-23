@@ -17,3 +17,6 @@
 - New command: /mmt search <text|regex> <text>.
 - New command: /mmt replace <text>.
 - CTRL+F opens a GUI that helps you to use the /mmt search and /mmt replace commands.
+
+
+### All you need to know is written in the [tutorial](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial)!
