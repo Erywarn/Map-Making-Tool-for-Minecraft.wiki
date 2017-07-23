@@ -1,10 +1,10 @@
 # Tutorial and explanations
 ## Summary
 General:
-- [Installation](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/_new#installation)
+- [Installation](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#installation)
 
 Features:
-- [How to use the "§" symbol?](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/_new#how-to-use-the--symbol)
+- [How to use the "§" symbol?](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#how-to-use-the--symbol)
 - 
 ***
 ## Installation
