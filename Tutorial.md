@@ -7,6 +7,11 @@ Features:
 - [The "§" symbol](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the--symbol)
 - [The chat message maximum size](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the-chat-message-maximum-size)
 - [The "commandBlockEnabled" gamerule](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#the-commandblockenabled-gamerule)
+- [/mmt blockdata](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#mmt-blockdata)
+- [/mmt entitydata](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#mmt-entitydata)
+- [/mmt search](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#mmt-search)
+- [/mmt replace](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#mmt-replace)
+- [CTRL + F](https://github.com/Erywarn/Map-Making-Tool-for-Minecraft/wiki/Tutorial#ctrl--f)
 ***
 ## Installation
 1. Download the latest mod version
