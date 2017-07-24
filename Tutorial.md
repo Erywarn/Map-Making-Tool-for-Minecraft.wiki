@@ -49,4 +49,4 @@ Usage: `/mmt search text|regex <text>`
 This will edit the command of the command blocks found with /mmt search, by replacing the matching text with the text.
 ***
 ## CTRL + F
-It allows you to open a GUI, that helps you to use the /mmt search and /mmt replace commands.
+It opens a GUI, that helps you to use the /mmt search and /mmt replace commands.
